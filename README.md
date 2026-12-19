@@ -198,6 +198,9 @@ Notes:
 <!-- handsoff-issue-1023 -->
 - #1023: dashboard: settings page bank account section shows no connection status — merchants don't know if payout is configured
 
+<!-- handsoff-issue-975 -->
+- #975: components: chart components do not display a 'no data' state — render empty axes with no explanation
+
 <!-- handsoff-issue-982 -->
 - #982: performance: Recharts imported as a full bundle — 200KB+ added to every analytics page load
 
